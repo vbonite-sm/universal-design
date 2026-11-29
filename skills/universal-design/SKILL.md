@@ -1,6 +1,6 @@
 ---
 name: universal-design
-description: Build, redesign, polish, critique or audit any web UI (landing page, app screen, dashboard, component, design system) so it reads as designed, not generated.
+description: Build, redesign, polish, critique or audit any web UI (landing page, app screen, dashboard, component), or generate a design bible or design system, so it reads as designed, not generated.
 ---
 
 # Universal design
@@ -28,6 +28,9 @@ The goal of every run: a screen only this product could have, that works for eve
 | Polish before shipping | Section 6 plus the passes in 4 that the audit touches |
 | A critique or audit, no edits | Section 8. Report, do not edit |
 | A design system or tokens | Section 5 |
+| A design bible, style guide, brand kit or design system document | Read `references/design-bible.md`, then follow it |
+| A SaaS screen (dashboard, settings, pricing, auth, onboarding) | Also read `references/saas-patterns.md` |
+| A QA or testing dashboard (runs, failures, coverage, flakiness) | Also read `references/qa-dashboard-patterns.md` |
 
 Heavy slop (signs across color, type, icons and copy): full redesign pass. Light slop (mostly designed, a few signs): fix only what the audit found, keep palette, type, layout and visual, and put bigger ideas in the report as suggestions. No slop: say so, suggest at most three refinements with exact values, and stop. Never change a good screen just to make it different.
 
@@ -325,6 +328,8 @@ On a live product, create no side effects: no real submissions, sign-ups, emails
 The direction (five lines), a few lines per pass on what changed, the checks you ran and their results, every assumed fact, every stand-in photograph and slot the client must fill, every claim you removed or need confirmed, any image prompt you wrote, and what you could not verify.
 
 ## Credits
+
+The design bible mode and the SaaS and QA dashboard patterns come from Vlad Bonite's own design-bible-generator and ui-from-brief skills, rewritten to follow these rules.
 
 Adapted from, with changes (merged, condensed, conflicts resolved):
 

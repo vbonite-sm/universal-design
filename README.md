@@ -13,6 +13,8 @@ It merges the six most used design skills on GitHub into one file. Overlaps are 
 - A quality floor: accessibility, touch, states and flows, forms, performance, responsive
 - A catalogue of slop and template signs
 - Review and audit output with severity, evidence and a verdict
+- Design bible mode: one HTML file documenting the whole system, with rendered states, computed contrast, error states and token exports (`references/design-bible.md`)
+- SaaS and QA dashboard screen patterns (`references/saas-patterns.md`, `references/qa-dashboard-patterns.md`)
 
 ## Install
 
