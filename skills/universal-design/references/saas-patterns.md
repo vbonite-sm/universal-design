@@ -60,7 +60,7 @@
 **Rules**:
 - Max 5 steps. Each step = one decision or one input group
 - Never ask for info you could collect later
-- Final step = success state with confetti or celebration moment
+- Final step = a success state that says what is ready and what to do next (one small celebration moment is fine here, never confetti on every step)
 
 ---
 
@@ -101,7 +101,7 @@
 **Left side (split)**: Brand illustration, testimonial quote, or product screenshot
 **Right side / Card**:
 - Logo
-- Heading ("Welcome back" / "Create your account")
+- Heading that names the action ("Log in to [Product]" / "Create your account")
 - Social auth buttons (Google, GitHub) if applicable, above the divider
 - Email + password fields
 - Primary CTA

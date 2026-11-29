@@ -31,15 +31,15 @@ QA dashboards are **decision-support tools**. Every design choice should answer:
 Always use this system for status across all QA UIs:
 
 ```
-PASSED    → green  + ✓ checkmark
-FAILED    → red    + ✗ cross
-SKIPPED   → gray   + → arrow
-PENDING   → yellow + ○ circle
-RUNNING   → blue   + spinner (animated)
-BLOCKED   → orange + ⊘ block icon
+Passed    → green  + check icon
+Failed    → red    + x icon
+Skipped   → gray   + skip icon
+Pending   → amber  + circle icon
+Running   → blue   + spinner (animated, the only moving badge)
+Blocked   → orange + ban icon
 ```
 
-Badge anatomy: `[icon] [LABEL]` in a pill shape with 4px padding, using monospace or tabular-nums for counts.
+Badge anatomy: `[icon] [Label]` in sentence case, in a pill with 4px by 8px padding, line icons from the project's one set (never Unicode glyphs), tabular-nums for counts.
 
 ---
 
@@ -83,7 +83,7 @@ Badge anatomy: `[icon] [LABEL]` in a pill shape with 4px padding, using monospac
 
 **Row states**:
 - Failed row: subtle error-tinted row background plus a status icon, scannable at a glance (no side stripe)
-- Flaky row: amber-tinted left border
+- Flaky row: amber-tinted row background plus a flaky icon (no side stripe)
 - Running row: animated shimmer effect
 
 ---
@@ -93,7 +93,7 @@ Badge anatomy: `[icon] [LABEL]` in a pill shape with 4px padding, using monospac
 **Layout**: Two panels: test info (left 40%) + error detail (right 60%)
 
 **Left panel**:
-- Test name (large, bold)
+- Test name (large, weight 500 to 600)
 - Suite path (monospace, muted)
 - Status badge
 - Run metadata: date, duration, browser/env, CI run link
